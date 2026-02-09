@@ -1,0 +1,9 @@
+sum_even: 14.833µs
+fast_fib: 209ns
+fast_dedup: 277.666µs
+sum_even: 29.041µs
+fast_fib: 84ns
+fast_dedup: 199.5µs
+sum_even: 22µs
+fast_fib: 416ns
+fast_dedup: 188.083µs
